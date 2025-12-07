@@ -1,0 +1,1807 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>vCard - Personal Portfolio</title>
+
+  <!--
+    - favicon
+  -->
+  <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
+
+  <!--
+    - custom css link
+  -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <!--
+    - google font link
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!--
+    - #MAIN
+  -->
+
+  <main>
+
+    <!--
+      - #SIDEBAR
+    -->
+
+    <aside class="sidebar" data-sidebar>
+
+      <div class="sidebar-info">
+
+        <figure class="avatar-box">
+          <img src="./assets/images/my-avatar.png" alt="Om More" width="80">
+        </figure>
+
+        <div class="info-content">
+          <h1 class="name" title="Om More">Om More</h1>
+
+          <p class="title">Engineer</p>
+        </div>
+
+        <button class="info_more-btn" data-sidebar-btn>
+          <span>Show Contacts</span>
+
+          <ion-icon name="chevron-down"></ion-icon>
+        </button>
+
+      </div>
+
+      <div class="sidebar-info_more">
+
+        <div class="separator"></div>
+
+        <ul class="contacts-list">
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="mail-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Email</p>
+
+              <a href="mailto:ommore129@gmail.com" class="contact-link">ommore129@gmail.com</a>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="phone-portrait-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Phone</p>
+
+              <a href="tel:+12133522795" class="contact-link">+1 (979) 326-5614</a>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="calendar-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Birthday</p>
+
+              <time datetime="1982-06-23">Feb 19, 2001</time>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="location-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Location</p>
+
+              <address>Wilton, Connecticut, USA</address>
+            </div>
+
+          </li>
+
+        </ul>
+
+        <div class="separator"></div>
+
+        <ul class="social-list">
+
+          
+
+           <li class="social-item">
+          <a href="https://www.linkedin.com/in/om-more-cssgb-71a81117b/" class="social-link">
+          <ion-icon name="logo-linkedin"></ion-icon>
+          </a>
+          </li>
+
+
+           <li class="social-item">
+          <a href="https://github.com/Ommore5807" class="social-link">
+          <ion-icon name="logo-github"></ion-icon>
+          </a>
+          </li>
+
+          <li class="social-item">
+         <a href="https://sites.google.com/view/ommore5807/home" class="social-link">
+         <ion-icon name="globe-outline"></ion-icon>
+         </a>
+        </li>
+
+
+
+        </ul>
+
+      </div>
+
+    </aside>
+
+
+
+
+
+    <!--
+      - #main-content
+    -->
+
+    <div class="main-content">
+
+      <!--
+        - #NAVBAR
+      -->
+
+      <nav class="navbar">
+
+        <ul class="navbar-list">
+
+          <li class="navbar-item">
+            <button class="navbar-link  active" data-nav-link>About</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Resume</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Portfolio</button>
+          </li>
+
+          <!-- <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Blog</button>
+          </li> -->
+
+          <!-- <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Contact</button>
+          </li> -->
+
+        </ul>
+
+      </nav>
+
+
+
+
+
+      <!--
+        - #ABOUT
+      -->
+
+      <article class="about  active" data-page="about">
+
+        <header>
+          <h2 class="h2 article-title">About me</h2>
+        </header>
+
+        <section class="about-text">
+          <p>
+            Imagine hands-on robotics rigs evolving into autonomous systems and precision mechatronics. 
+            For five years I’ve pushed ideas through modeling, simulation loops, controller tuning, and rapid prototyping wringing out kinematics, dynamics, and noise until robots, sensors, and mechanisms behave.
+          </p>
+
+          <p>
+            From TAMU research labs and ASML mechatronic modules to full-scale industrial lines, I own the controls, modeling, and build flow coding ROS stacks, tightening state-space models, and lighting dashboards teams can rely on. 
+            Systems I design and test respond faster, fail less, and scale smarter. 
+            Turning engineering rigor into real-world performance.
+          </p>
+        </section>
+
+
+        <!--
+          - service
+        -->
+
+        <section class="service">
+
+          <h3 class="h3 service-title">What i'm doing</h3>
+
+          <ul class="service-list">
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-semiconductor.png"
+                alt="design icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Semiconductor</h4>
+
+                <p class="service-item-text">
+                  EXE 5000 Reticle Handler Module • NXE 3600 / NXE 3800F Reticle Handler Modules • Clean Room Installation • Production Line Install & Procedure Management •
+                </p>
+              </div>
+
+              <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-robotics.png"
+                 alt="design icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Robotics (Kinematics)</h4>
+
+                <p class="service-item-text">
+                  Vehicle Dynamics • Forward / Inverse Kinematics • Legged Robot Modeling • Manipulators • Trajectory Generation •
+                </p>
+              </div>
+
+              <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-dev.svg"
+                 alt="design icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Robotics (Software)</h4>
+
+                <p class="service-item-text">
+                  Sensor Fusion • Planning • Perception • SLAM • Localization • Reinforcement Learning • Machine Learning •
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-control.png" alt="Web development icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Mechatronics & Controls</h4>
+
+                <p class="service-item-text">
+                  FFT (Time & Frequency Domain) • Classical & Linear Control • PID • MPC • LQR • Servo Tuning •
+                </p>
+              </div>
+
+              </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-embedded.png" alt="Web development icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Embedded Systems</h4>
+
+                <p class="service-item-text">
+                  Communication Protocols (CAN, LIN, WiFi, UART, SPI) • RTOS • Microcontrollers (Raspberry Pi, Arduino, Jetson Nano, ESP32) • Sensors (LiDAR, Depth Cameras, IMU, Motors, Actuators) •
+                </p>
+              </div>
+
+              </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-testing.png" alt="Web development icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Testing</h4>
+
+                <p class="service-item-text">
+                  SIL • MIL • HIL • Test Rig Design • DMM • Oscilloscope • Low/High Voltage Testing •
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-mechanical.png" alt="mobile app icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Mechanical Design & Product Design</h4>
+
+                <p class="service-item-text">
+                  Industrial Design • 2D/3D CAD • FEA • GD&T • Opto-electronics • DFM • Prototyping •
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-manufacturing.png" alt="camera icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">High Volume Manufacturing</h4>
+
+                <p class="service-item-text">
+                  Machining (CNC, Milling, Turning, Drilling) • Additive Manufacturing (3D Printing, SLS) • Six Sigma • Kaizen •
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-thermal.png" alt="camera icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Thermal & Simulation</h4>
+
+                <p class="service-item-text">
+                  CFD • FEA • Thermal Management • Energy Efficiency • Simulation •
+                </p>
+              </div>
+
+            </li>
+            
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-design.svg" alt="camera icon" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Data-Driven Project Management</h4>
+
+                <p class="service-item-text">
+                  AI • Tableau • SAP • PTC Arbotext • NX Teamcenter •
+                </p>
+              </div>
+
+            </li>
+          </ul>
+
+        </section>
+
+
+        <!--
+          - testimonials
+        -->
+
+        <section class="testimonials">
+
+          <h3 class="h3 testimonials-title">Testimonials</h3>
+
+          <ul class="testimonials-list has-scrollbar">
+
+            <li class="testimonials-item">
+              <div class="content-card" data-testimonials-item>
+
+                <figure class="testimonials-avatar-box">
+                  <img src="./assets/images/avatar-1.png" alt="Kristof Janssen" width="60" data-testimonials-avatar>
+                </figure>
+
+                <h4 class="h4 testimonials-item-title" data-testimonials-title>Kristof Janssen<span style="font-size: 0.75em;">(Principal Architect, ASML)</span></h4>
+
+                <div class="testimonials-text" data-testimonials-text>
+                  <p>
+                    Om joined ASML as an intern in our Mechatronics team. 
+                    It was good to see that Om is independent and not shy to ask other colleagues for advise. 
+                    In the end we can say that Om's motivations and eagerness to learn made this project a success. 
+                    Om is a team player and would be an asset in any mechatronics team looking for an all-round  engineer.
+
+                  </p>
+                </div>
+
+              </div>
+            </li>
+
+            <li class="testimonials-item">
+              <div class="content-card" data-testimonials-item>
+
+                <figure class="testimonials-avatar-box">
+                  <img src="./assets/images/avatar-5.png" alt="Shivang Shekhar" width="60" data-testimonials-avatar>
+                </figure>
+
+                <h4 class="h4 testimonials-item-title" data-testimonials-title>Shivang Shekhar<span style="font-size: 0.75em;">(Senior Mechatronics Engineer, ASML)</span></h4>
+
+                <div class="testimonials-text" data-testimonials-text>
+                  <p>
+                   I had the pleasure of working with Om during his internship at ASML, and I liked his dedication, work ethic, and technical abilities. 
+                   Om exhibited a strong commitment to learning and making meaningful contributions to the projects he was assigned. 
+                   His ability to quickly grasp complex concepts and apply them to solve challenging problems was key to his success throughout his internship. This drive for self-improvement, combined with his work ethic, makes Om an asset to any organization.
+
+                  </p>
+                </div>
+
+              </div>
+            </li>
+
+            <li class="testimonials-item">
+              <div class="content-card" data-testimonials-item>
+
+                <figure class="testimonials-avatar-box">
+                  <img src="./assets/images/avatar-6.png" alt="Dr. Y. Raja Shekhar" width="60" data-testimonials-avatar>
+                </figure>
+
+                <h4 class="h4 testimonials-item-title" data-testimonials-title>Dr. Y. Raja Shekhar<span style="font-size: 0.75em;">(Professor, VIT Vellore)</span></h4>
+
+                <div class="testimonials-text" data-testimonials-text>
+                  <p>
+                    Of my experiences with Om More is as a student in my 1.Product design and manufacturing; 2. design process planning and management, the courses approved by NASSCOM for B.Tech curriculum. He has passed the subject with flying S grades. 
+                    I highly recommend him and his passion to work hard, provides any company and his team an potential resource to out perform in challenging environments.
+
+                  </p>
+                </div>
+
+              </div>
+            </li>
+
+            <li class="testimonials-item">
+              <div class="content-card" data-testimonials-item>
+
+                <figure class="testimonials-avatar-box">
+                  <img src="./assets/images/avatar-1.png" alt="Shivendra Bhosale" width="60" data-testimonials-avatar>
+                </figure>
+
+                <h4 class="h4 testimonials-item-title" data-testimonials-title>Shivendra Bhosale<span style="font-size: 0.75em;">(CEO, Baliraja Trailers- PVT Ltd)</span></h4>
+
+                <div class="testimonials-text" data-testimonials-text>
+                  <p>
+                    I had the pleasure of working with Om during their internship at Baliraja Trailer Pvt. Ltd. Om made a significant impact by implementing design changes to improve the structural integrity of our sugar crane trailers, enhancing their ability to handle higher loads with increased stability. 
+                    I highly recommend them for any future opportunities in design and manufacturing sectors.
+
+                  </p>
+                </div>
+
+              </div>
+            </li>
+
+          </ul>
+
+        </section>
+
+
+        <!--
+          - testimonials modal
+        -->
+
+        <div class="modal-container" data-modal-container>
+
+          <div class="overlay" data-overlay></div>
+
+          <section class="testimonials-modal">
+
+            <button class="modal-close-btn" data-modal-close-btn>
+              <ion-icon name="close-outline"></ion-icon>
+            </button>
+
+            <div class="modal-img-wrapper">
+              <figure class="modal-avatar-box">
+                <img src="./assets/images/avatar-1.png" alt="Daniel lewis" width="80" data-modal-img>
+              </figure>
+
+              <img src="./assets/images/icon-quote.svg" alt="quote icon">
+            </div>
+
+            <div class="modal-content">
+
+              <h4 class="h3 modal-title" data-modal-title>Daniel lewis</h4>
+
+              <time datetime="2025-01-15">15 Jan, 2025</time>
+
+              <div data-modal-text>
+                <p>
+                  Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
+                  lot of experience
+                  and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
+                  consectetur adipiscing
+                  elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
+                </p>
+              </div>
+
+            </div>
+
+          </section>
+
+        </div>
+
+
+   
+
+      </article>
+
+
+
+      <!--
+        - #RESUME
+      -->
+
+      <article class="resume" data-page="resume">
+
+        <header>
+          <h2 class="h2 article-title">Resume</h2>
+        </header>
+
+                <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Experience</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">ASML (Mechanical Engineer)</h4>
+
+              <span>Oct 2025 — Present</span>
+
+              <p class="timeline-text">
+                Semiconductor Manufacturing (NXE 3600/3800 Module Integration and Testing)
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">SMART Robotics (Graduate Research Engineer)</h4>
+
+              <span>May 2025 — Sept 2025</span>
+
+              <p class="timeline-text">
+                Autonomous Vehicle (Torque Vector Control).
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">ASML (Mechatronics Engineer)</h4>
+
+              <span>May 2024 — May 2025</span>
+
+              <p class="timeline-text">
+                Precision systems, EUV-EXE-5000.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">SMART Robotics (Graduate Research Engineer)</h4>
+
+              <span>May 2023 — May 2024</span>
+
+              <p class="timeline-text">
+                 R&D, Hardware & Robot System Integration. Mobile Robots (Legged robots and Wheeled robots) 
+              </p>
+
+            </li>
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Arcelor Mittal Nippon Steel (Graduate Engineering Trainee)</h4>
+
+              <span>May 2022 — Dec 2022</span>
+
+              <p class="timeline-text">
+                High-Volume Manufacturing.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Baliraja Trailer PVT Ltd. </h4>
+
+              <span>June 2020 — Dec 2021</span>
+
+              <p class="timeline-text">
+                Hydraulic Trailers, Mechanical Design, Sensor integration.
+              </p>
+
+            </li>
+
+           
+         </ol>
+
+        </section>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Education</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Texas A&M University</h4>
+
+              <span>2023 — 2025</span>
+
+              <p class="timeline-text">
+                <a href="https://sites.google.com/view/ommore5807/education/course-work" target="_blank">Course-Work</a>
+                
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Vellore Institue of Technology</h4>
+
+              <span>2018 — 2022</span>
+
+              <p class="timeline-text">
+                <a href="https://sites.google.com/view/ommore5807/education/course-work" target="_blank">Course-Work</a>
+              </p>
+
+               </ol>
+
+             <section class="timeline">
+
+  <div class="title-wrapper">
+    <div class="icon-box">
+      <ion-icon name="ribbon-outline"></ion-icon>
+    </div>
+    <h3 class="h3">Certifications</h3>
+  </div>
+
+  <div class="skills-block">
+    <h3>My Certifications <a href="https://drive.google.com/drive/u/1/folders/1_hf-QTV8ytpKIYC0xdxXp2ta8Y_0EcQ8" target="_blank">Certificates</a></h3>
+
+    <div class="tag-container">
+  <span class="tag">Certified MATLAB Associate</span>
+  <span class="tag">MATLAB</span>
+  <span class="tag">SIMULINK</span>
+  <span class="tag">SolidWorks</span>
+  <span class="tag">LabVIEW</span>
+  <span class="tag">Six Sigma Green Belt (Council of Six Sigma)</span>
+  <span class="tag">ROS 2 (Odometry and Control)</span>
+  <span class="tag">ROS 2 (Trajectory and Control)</span>
+  <span class="tag">GIT</span>
+
+  <span class="tag">ESP32 for Arduino Makers</span>
+  <span class="tag">TensorFlow: Machine Learning & AI Basics</span>
+  <span class="tag">Artificial Intelligence for Robotics</span>
+
+  <span class="tag">Introduction to Python Programming</span>
+
+  <span class="tag">Modern Vehicle Technology</span>
+
+  <span class="tag">CAD/CAM/CAE using Fusion 360</span>
+
+      <!-- Add more certifications here -->
+      <!-- Example: -->
+      <!-- <span class="tag">ROS Developer Certification</span> -->
+      <!-- <span class="tag">PLC Programming Training</span> -->
+    </div>
+  </div>
+
+</section>
+
+                   
+
+         
+
+
+
+          </ol>
+
+  <section class="skills-section">
+
+  <h2 class="skills-title">Skills</h2>
+
+<!-- Robotics -->
+<div class="skills-block">
+  <h3>Robotics</h3>
+  <div class="tag-container">
+    <!-- Skills -->
+    <span class="tag">Gazebo</span>
+    <span class="tag">RVIZ</span>
+    <span class="tag">Microcontrollers</span>
+    <span class="tag">C/C++ Programming</span>
+    <span class="tag">Kinematics</span>
+    <span class="tag">Robot Simulation</span>
+    <span class="tag">Additive Manufacturing</span>
+    <span class="tag">Simscape-Multibody</span>
+
+    <!-- Software Experience -->
+    <span class="tag">MATLAB/Simulink</span>
+    <span class="tag">Visual Studio</span>
+    <span class="tag">SolidWorks</span>
+    <span class="tag">Fusion 360</span>
+    <span class="tag">Bamboo Labs</span>
+    <span class="tag">ROS (Noetic)</span>
+    <span class="tag">ROS2 (Humble)</span>
+    <span class="tag">Gen AI</span>
+    <span class="tag">Machine Learning</span>
+  </div>
+</div>
+
+<!-- Controls -->
+<div class="skills-block">
+  <h3>Controls</h3>
+  <div class="tag-container">
+    <!-- Skills -->
+    <span class="tag">Circuit Design</span>
+    <span class="tag">Communication Systems</span>
+    <span class="tag">Control System Simulation</span>
+    <span class="tag">Feedback Control</span>
+    <span class="tag">Signal Processing</span>
+
+    <!-- Experience -->
+    <span class="tag">ASML Mechatronics & Controls Co-op</span>
+    <span class="tag">System Dynamics</span>
+    <span class="tag">Stateflow</span>
+    <span class="tag">OOP</span>
+    <span class="tag">Data Structures</span>
+    <span class="tag">Robotics System Toolbox</span>
+
+    <!-- Software -->
+    <span class="tag">Python</span>
+    <span class="tag">MS Excel</span>
+    <span class="tag">MATLAB App Designer</span>
+  </div>
+</div>
+
+<!-- Modelling -->
+<div class="skills-block">
+  <h3>Modelling</h3>
+  <div class="tag-container">
+    <span class="tag">SIL Testing</span>
+    <span class="tag">HIL Testing</span>
+    <span class="tag">State-Space Modeling</span>
+    <span class="tag">Linear Control</span>
+    <span class="tag">Nonlinear Control</span>
+    <span class="tag">Robust Control</span>
+  </div>
+</div>
+
+<!-- Manufacturing -->
+<div class="skills-block">
+  <h3>Manufacturing</h3>
+  <div class="tag-container">
+    <!-- Tools -->
+    <span class="tag">Piranha Hydraulic Ironworker</span>
+    <span class="tag">Angle Grinder</span>
+    <span class="tag">TIG Welder</span>
+    <span class="tag">Klutch Drill Press</span>
+
+    <!-- Software -->
+    <span class="tag">Siemens S7-1200</span>
+    <span class="tag">Ladder Logic</span>
+  </div>
+</div>
+
+<!-- Design -->
+<div class="skills-block">
+  <h3>Design</h3>
+  <div class="tag-container">
+    <span class="tag">Siemens NX</span>
+    <span class="tag">CATIA</span>
+    <span class="tag">AutoCAD</span>
+    <span class="tag">ANSYS</span>
+    <span class="tag">Abaqus</span>
+  </div>
+</div>
+
+
+</section>
+
+
+
+      </article>
+
+
+
+
+
+      <!--
+        - #PORTFOLIO
+      -->
+
+      <article class="portfolio" data-page="portfolio">
+
+        <header>
+  <h2 class="h2 article-title">
+    portfolio <span class="small-text">(Click on Project title for source code/info.)</span>
+  </h2>
+</header>
+
+
+        <section class="Projects">
+
+          <ul class="filter-list">
+
+            <li class="filter-item">
+              <button class="active" data-filter-btn>All</button>
+            </li>
+             
+            <li class="filter-item">
+              <button data-filter-btn>Semiconductor</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>Robotics (Kinematics)</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>Robotics (Software)</button>
+            </li>
+            <li class="filter-item">
+              <button data-filter-btn>Mechatronics & Controls</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>Embedded Systems</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>Testing</button>
+            </li>
+            <li class="filter-item">
+              <button data-filter-btn>Mechanical Design & Product Design</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>High Volume Manufacturing</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>Thermal & Simulation</button>
+            </li>
+            <li class="filter-item">
+              <button data-filter-btn>Data-Driven Project Management</button>
+            </li>
+
+          </ul>
+
+          <div class="filter-select-box">
+
+            <button class="filter-select" data-select>
+
+              <div class="select-value" data-selecct-value>Select category</div>
+
+              <div class="select-icon">
+                <ion-icon name="chevron-down"></ion-icon>
+              </div>
+
+            </button>
+
+            <ul class="select-list">
+
+              <li class="select-item">
+                <button data-select-item>All</button>
+              </li>
+
+              
+
+               <li class="select-item">
+                <button data-select-item>Semiconductor</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Robotics (Kinematics)</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Robotics (Software)</button>
+              </li>
+
+               <li class="select-item">
+                <button data-select-item>Mechatronics & Controls</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Embedded Systems</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Testing</button>
+              </li>
+
+               <li class="select-item">
+                <button data-select-item>Mechanical Design & Product Design</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>High Volume Manufacturing</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Thermal & Simulation</button>
+              </li>
+
+               <li class="select-item">
+                <button data-select-item>Data-Driven Project Management</button>
+              </li>
+
+            </ul>
+
+          </div>
+
+    <ul class="project-list">
+
+
+     
+
+          
+
+             <!--  -->
+
+                <li class="project-item  active" data-filter-item data-category="semiconductor">
+              <a href="https://sites.google.com/view/ommore5807/experience/mechanical-engineer-asml">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_1.png" alt="finance" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Lithography Module Installation Roadmap</h3>
+
+                <p class="project-category">Semiconductor</p>
+
+              </a>
+            </li>
+
+             <li class="project-item  active" data-filter-item data-category="semiconductor">
+              <a href="https://sites.google.com/view/ommore5807/experience/mechatronics-engineering-intern">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_2.png" alt="finance" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Robot Schedule Optimizer (Throughput Model)</h3>
+
+                <p class="project-category">Semiconductor</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="robotics (kinematics)">
+              <a href="https://sites.google.com/view/ommore5807/projects/x-type-octocopter-drone/kinematics">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_3.png" alt="fundo" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Modeling of Octacopteral Drone</h3>
+
+                <p class="project-category">Robotics (Kinematics)</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="robotics (kinematics)">
+              <a href="https://sites.google.com/view/ommore5807/projects/origami-robot-design/kinematics">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_4.png" alt="fundo" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Origami Flower Robot Modeling</h3>
+
+                <p class="project-category">Robotics (Kinematics)</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="robotics (kinematics)">
+              <a href="https://sites.google.com/view/ommore5807/projects/design-and-development-of-a-crop-monitoring-and-inspection-robot/kinematics">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_5.png" alt="fundo" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Modeling of Agricultural Hexapod</h3>
+
+                <p class="project-category">Robotics (Kinematics)</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="robotics (kinematics)">
+              <a href="https://sites.google.com/view/ommore5807/projects/turtle-bot/kinematics">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_6.png" alt="fundo" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Modeling of Turtle Bot</h3>
+
+                <p class="project-category">Robotics (Kinematics)</p>
+
+              </a>
+            </li>
+
+             <li class="project-item  active" data-filter-item data-category="robotics (software)">
+              <a href="https://sites.google.com/view/ommore5807/projects/system-design-of-autonomous-indoor-delivery-robot-using-software-based">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_7.png" alt="fundo" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">System Design of Autonomous Indoor Robot</h3>
+
+                <p class="project-category">Robotics (Software)</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="robotics (software)">
+              <a href="https://sites.google.com/view/ommore5807/projects/implementation-of-a-and-dijkstra-on-selected-map-site">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_8.png" alt="fundo" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Path planning in Texas A&M Univrsity map using A* and Dijkstra</h3>
+
+                <p class="project-category">Robotics (Software)</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="robotics (software)">
+              <a href="https://sites.google.com/view/ommore5807/projects/dijkstras-algorithm-for-magnetic-levitating-platform">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_9.png" alt="fundo" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Path planning in Grid Based Platform Using Dijkstra</h3>
+
+                <p class="project-category">Robotics (Software)</p>
+
+              </a>
+            </li>
+
+              <li class="project-item  active" data-filter-item data-category="robotics (software)">
+              <a href="https://sites.google.com/view/ommore5807/projects/ros-based-control-model-for-6-axis-fanuc-manipulator-trajectory-tracking">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_10.png" alt="fundo" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">ROS Based Control Model for 6 Axis Fanuc Manipulator</h3>
+
+                <p class="project-category">Robotics (Software)</p>
+
+              </a>
+            </li>
+
+           <li class="project-item  active" data-filter-item data-category="robotics (software)">
+              <a href="https://sites.google.com/view/ommore5807/projects/study-of-constrained-iterative-lqr-for-on-road-autonomous-ariving-motion">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_11.png" alt="fundo" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Autonomous Vehicle Navigation Using CILQR Algorithm</h3>
+
+                <p class="project-category">Robotics (Software)</p>
+
+              </a>
+            </li>
+
+           <li class="project-item  active" data-filter-item data-category="robotics (software)">
+              <a href="https://sites.google.com/view/ommore5807/projects/autonomous-panzer/software">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_12.png" alt="fundo" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Autonomous Panzer</h3>
+
+                <p class="project-category">Robotics (Software)</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="robotics (software)">
+              <a href="https://sites.google.com/view/ommore5807/projects/mpc-projects/mpc-based-parking-and-lane-following">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_13.png" alt="fundo" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">MPC Based Parking and Lane Follower</h3>
+
+                <p class="project-category">Robotics (Software)</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="mechatronics & controls">
+              <a href="https://sites.google.com/view/ommore5807/experience/teaching-assistant-eset">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_14.png" alt="dsm." loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Control Systems Lab</h3>
+
+                <p class="project-category">Mechatronics & Controls</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="mechatronics & controls">
+              <a href="https://sites.google.com/view/ommore5807/experience/teaching-assistant-meen">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_15.png" alt="dsm." loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Dynamics and Modeling Lab</h3>
+
+                <p class="project-category">Mechatronics & Controls</p>
+
+              </a>
+            </li>
+
+           <li class="project-item  active" data-filter-item data-category="mechatronics & controls">
+              <a href="https://sites.google.com/view/ommore5807/projects/pid-tuning-of-the-robot-end-effector">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_16.jpg" alt="dsm." loading="lazy">
+                </figure>
+
+                <h3 class="project-title">PID Tuning of Robotic End Affector</h3>
+                
+                <p class="project-category">Mechatronics & Controls</p>
+
+              </a>
+            </li>
+
+           <li class="project-item  active" data-filter-item data-category="mechatronics & controls">
+              <a href="https://sites.google.com/view/ommore5807/projects/labview-projects">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_17.png" alt="dsm." loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Labview Models for Data Collection</h3>
+                
+                <p class="project-category">Mechatronics & Controls</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="embedded systems">
+              <a href="https://sites.google.com/view/ommore5807/projects/sae-formula-ev/embedded-system">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_18.png" alt="dsm." loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Formula EV Hardware Integration</h3>
+                
+                <p class="project-category">Embedded Systems</p>
+
+              </a>
+            </li>
+
+                    <li class="project-item  active" data-filter-item data-category="embedded systems">
+              <a href="https://sites.google.com/view/ommore5807/projects/design-and-practical-implementation-to-test-vehicle-dynamics-commu">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_19.png" alt="dsm." loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Autonomous Vehicle Integration</h3>
+                
+                <p class="project-category">Embedded Systems</p>
+
+              </a>
+            </li>
+
+           <li class="project-item  active" data-filter-item data-category="embedded systems">
+              <a href="https://sites.google.com/view/ommore5807/projects/design-and-development-of-a-crop-monitoring-and-inspection-robot/embedded-systems">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_20.png" alt="dsm." loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Agricultural Hexapod Hardware Integration</h3>
+                
+                <p class="project-category">Embedded Systems</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="testing">
+              <a href="https://sites.google.com/view/ommore5807/projects/sae-formula-ev/testing">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_21.png" alt="dsm." loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Formula EV Hardware Testing</h3>
+                
+                <p class="project-category">Testing</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="testing">
+              <a href="https://sites.google.com/view/ommore5807/projects/mecanum-wheel-autonomous-vehicle/testing">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_22.png" alt="dsm." loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Autonomous Vehicle Testing</h3>
+                
+                <p class="project-category">Testing</p>
+
+              </a>
+            </li>
+
+           <li class="project-item  active" data-filter-item data-category="testing">
+              <a href="https://sites.google.com/view/ommore5807/projects/design-and-development-of-a-crop-monitoring-and-inspection-robot/testing">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_23.png" alt="dsm." loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Agricultural Hexapod Hardware Testing</h3>
+                
+                <p class="project-category">Testing</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="testing">
+              <a href="https://sites.google.com/view/ommore5807/projects/x-type-octocopter-drone/testing">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_24.png" alt="dsm." loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Octacopteral Drone Testing</h3>
+                
+                <p class="project-category">Testing</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="mechanical design & product design">
+              <a href="https://github.com/Ommore5807/Solidworks_Models">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_25.png" alt="dsm." loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Formula EV and Go-kart Chassis Designs</h3>
+                
+                <p class="project-category">Mechanical Design & Product Design</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="mechanical design & product design">
+              <a href="https://github.com/Ommore5807/Solidworks_Models">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_26.png" alt="dsm." loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Industrial Mechanical Designs</h3>
+                
+                <p class="project-category">Mechanical Design & Product Design</p>
+
+              </a>
+            </li>
+
+           <li class="project-item  active" data-filter-item data-category="mechanical design & product design">
+              <a href="https://sites.google.com/view/ommore5807/projects/drone-for-surveillance-systems">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_27.png" alt="dsm." loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Survilliance Drone Design</h3>
+                
+                <p class="project-category">Mechanical Design & Product Design</p>
+
+              </a>
+            </li>
+
+           <li class="project-item  active" data-filter-item data-category="mechanical design & product design">
+              <a href="https://sites.google.com/view/ommore5807/projects/x-type-octocopter-drone">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_28.png" alt="dsm." loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Octacopteral Drone Design</h3>
+                
+                <p class="project-category">Mechanical Design & Product Design</p>
+
+              </a>
+            </li>
+
+                    <li class="project-item  active" data-filter-item data-category="mechanical design & product design">
+              <a href="https://sites.google.com/view/ommore5807/projects/smart-table">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_29.png" alt="dsm." loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Smart Table Design</h3>
+                
+                <p class="project-category">Mechanical Design & Product Design</p>
+
+              </a>
+            </li>
+
+           <li class="project-item  active" data-filter-item data-category="mechanical design & product design">
+              <a href="https://sites.google.com/view/ommore5807/projects/seds_vit">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_32.png" alt="dsm." loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Space Rover Design</h3>
+                
+                <p class="project-category">Mechanical Design & Product Design</p>
+
+              </a>
+            </li>
+
+           <li class="project-item  active" data-filter-item data-category="mechanical design & product design">
+              <a href="https://sites.google.com/view/ommore5807/projects/origami-robot-design">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_33.png" alt="dsm." loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Origami Flower Robot Design</h3>
+                
+                <p class="project-category">Mechanical Design & Product Design</p>
+
+              </a>
+            </li>
+
+           <li class="project-item  active" data-filter-item data-category="mechanical design & product design">
+              <a href="https://sites.google.com/view/ommore5807/projects/design-and-development-of-a-crop-monitoring-and-inspection-robot">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_34.png" alt="dsm." loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Agricultural Hexapod Design</h3>
+                
+                <p class="project-category">Mechanical Design & Product Design</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="high volume manufacturing">
+              <a href="https://sites.google.com/view/ommore5807/experience/full-time-intern">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_30.png" alt="dsm." loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Conventional Trailer Manufacturing</h3>
+                
+                <p class="project-category">High Volume Manufacturing</p>
+
+              </a>
+            </li>
+
+              <li class="project-item  active" data-filter-item data-category="high volume manufacturing">
+              <a href="https://sites.google.com/view/ommore5807/projects/design-and-development-of-a-crop-monitoring-and-inspection-robot/manufacturing">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_31.png" alt="dsm." loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Agricultural Hexapod Manufacturing</h3>
+                
+                <p class="project-category">High Volume Manufacturing</p>
+
+              </a>
+            </li>
+
+              <li class="project-item  active" data-filter-item data-category="high volume manufacturing">
+              <a href="https://sites.google.com/view/ommore5807/projects/x-type-octocopter-drone/manufacturing">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_35.png" alt="dsm." loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Octocopteral Drone Manufacturing</h3>
+                
+                <p class="project-category">High Volume Manufacturing</p>
+
+              </a>
+            </li>
+
+             <li class="project-item  active" data-filter-item data-category="high volume manufacturing">
+              <a href="https://sites.google.com/view/ommore5807/projects/sae-formula-ev">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_36.png" alt="dsm." loading="lazy">
+                </figure>
+
+                <h3 class="project-title">SAE Vehicle Manufacturing</h3>
+                
+                <p class="project-category">High Volume Manufacturing</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="thermal & simulation">
+              <a href="https://github.com/Ommore5807/Solidworks_Simulations">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_37.png" alt="dsm." loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Solidworks Simulations</h3>
+                
+                <p class="project-category">Thermal & Simulation</p>
+
+              </a>
+            </li>
+
+                     <li class="project-item  active" data-filter-item data-category="thermal & simulation">
+              <a href="https://sites.google.com/view/ommore5807/projects/x-type-octocopter-drone/simulations">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_38.png" alt="dsm." loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Octacopteral Drone CFD and FEA Simulations</h3>
+                
+                <p class="project-category">Thermal & Simulation</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="thermal & simulation">
+              <a href="https://sites.google.com/view/ommore5807/projects/i-shaped-drone/simulation">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_39.png" alt="dsm." loading="lazy">
+                </figure>
+
+                <h3 class="project-title">I shaped Drone Simulations</h3>
+                
+                <p class="project-category">Thermal & Simulation</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="thermal & simulation">
+              <a href="https://sites.google.com/view/ommore5807/projects/sub-slider-design">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_40.png" alt="dsm." loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Subslider Design</h3>
+                
+                <p class="project-category">Thermal & Simulation</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="data-driven project management">
+              <a href="https://sites.google.com/view/ommore5807/projects/ai-agents/cold-email">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_41.png" alt="dsm." loading="lazy">
+                </figure>
+
+                <h3 class="project-title">AI Agent for Customized Cold Email </h3>
+                
+                <p class="project-category">Data-Driven Project Management</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="data-driven project management">
+              <a href="https://sites.google.com/view/ommore5807/projects/machine-learning/yolo-dl-model">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_42.png" alt="dsm." loading="lazy">
+                </figure>
+
+                <h3 class="project-title">YOLO Deep Learning Model for Shape &Colour Detection</h3>
+                
+                <p class="project-category">Data-Driven Project Management</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="data-driven project management">
+              <a href="https://sites.google.com/view/ommore5807/home">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_43.png" alt="dsm." loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Website Design (Google) </h3>
+                
+                <p class="project-category">Data-Driven Project Management</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="data-driven project management">
+              <a href="#">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/Project_44.png" alt="dsm." loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Website Design (Github) </h3>
+                
+                <p class="project-category">Data-Driven Project Management</p>
+
+              </a>
+            </li>
+
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+
+
+
+
+
+
+
+    </div>
+
+  </main>
+
+
+
+
+
+
+  <!--
+    - custom js link
+  -->
+  <script src="./assets/js/script.js"></script>
+
+  <!--
+    - ionicon link
+  -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>
